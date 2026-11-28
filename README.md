@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/YomiHub-Project/Yomi-Game-Mode"><img width=120px height=120px src="https://raw.githubusercontent.com/YomiHub-Project/Yomi-Logo/main/Yomi-Game%20Mode.png" alt="Yomi-Game Mod Launcher"></a>
-  
+  <img width=96px height=96px src="https://yomihub-project.github.io/Yomi-Website/game-mod/icons/zzz.png" alt="Zenless Zone Zero">
 </p>
 
 <h3 align="center">Zenless-Zone-Zero-Mod-Tool-Yomi</h3>
@@ -8,7 +8,7 @@
 <div align="center">
 
 [![Status](https://img.shields.io/badge/status-active-success.svg)]()
-[![Extension](https://img.shields.io/badge/extension-zzz%201.0.2-blue.svg)](extension.json)
+[![Extension](https://img.shields.io/badge/extension-zzz%201.0.3-blue.svg)](extension.json)
 [![Launcher](https://img.shields.io/badge/launcher-%E2%89%A5%200.0.2-orange.svg)](https://github.com/YomiHub-Project/Yomi-Game-Mode/releases)
 [![License](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
 
@@ -38,7 +38,7 @@ Kho này chỉ chứa tệp mô tả `extension.json` (dữ liệu, **không có
 | | |
 |---|---|
 | Mã extension | `zzz` |
-| Phiên bản | `1.0.2` (cần launcher ≥ `0.0.2`) |
+| Phiên bản | `1.0.3` (cần launcher ≥ `0.0.2`) |
 | Kiểu mod | 3Dmigoto (ZZMI) |
 | Tệp game | `ZenlessZoneZero.exe`, `ZenlessZoneZeroBeta.exe` |
 | Nguồn tìm mod | GameBanana (game id 19567); Nexus Mods (`zenlesszonezero`); ModDB, ModWorkshop (tìm toàn trang theo tên game) |
